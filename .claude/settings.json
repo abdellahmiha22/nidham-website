@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cmd.exe /c start \"\" \"http://localhost:3000\")",
+      "PowerShell(netstat -ano)",
+      "Bash(pnpm dev *)",
+      "Bash(node fix-encoding.mjs)",
+      "Bash(npx next *)",
+      "Bash(start npx *)",
+      "Bash(cmd.exe /c \"start /B cmd /c \\\\\"cd C:\\\\\\\\Users\\\\\\\\abdellah\\\\\\\\OneDrive\\\\\\\\Desktop\\\\\\\\nidham-website\\\\\\\\site && npx next dev --port 3001\\\\\"\")",
+      "Bash(pnpm add *)",
+      "Bash(gh auth *)",
+      "Bash(git init *)",
+      "Bash(git config *)",
+      "Bash(git add *)",
+      "Bash(git rm *)",
+      "Bash(rmdir /s /q site\\\\.git)"
+    ]
+  }
+}
